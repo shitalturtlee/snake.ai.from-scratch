@@ -1,3 +1,6 @@
+import numpy as np
+
+CLOCKWISE = ["UP", "RIGHT", "DOWN", "LEFT"]
 import random
 
 GRID_WIDTH = 10
